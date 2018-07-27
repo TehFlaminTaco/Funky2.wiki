@@ -29,9 +29,9 @@ Anything not listed that may be subjected to an Operator precedence is considere
 | 11         | Not Equal              | `ne`            | Left To Right | `... != ...`  |
 | 12         | Bitwise And            | `bitand`        | Left To Right | `... & ...`   |
 | 13         | Bitwise Xor            | `bitxor`        | Left To Right | `... ~ ...`   |
-| 14         | Bitwise Or             | `bitor`         | Left To Right | `... | ...`   |
+| 14         | Bitwise Or             | `bitor`         | Left To Right | `... \| ...`  |
 | 15         | Logical And            | `and`           | Left To Right | `... and ...` |
 | 15         | Logical And            | `and`           | Left To Right | `... && ...`  |
 | 16         | Logical Or             | `or`            | Left To Right | `... or ...`  |
-| 16         | Logical Or             | `or`            | Left To Right | `... || ...`  |
+| 16         | Logical Or             | `or`            | Left To Right | `... \|\| ...`|
 | 17         | Logical Not            | `not`           | Right To Left | `not ...`     |
